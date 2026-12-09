@@ -6,3 +6,5 @@ Adults account for 590 of the 1,000 records (59%), nearly double the Old bracket
 Purchase conversion peaks at 0–1 Miles (~200 buyers vs. ~165 non-buyers) and remains favorable at 2–5 Miles (~95 buyers vs. ~68 non-buyers). Beyond 5 miles, non-buyers outnumber buyers sharply, dropping to ~35 buyers at More than 10 miles.
 ## Actionable Recommendations:
 Target Marketing: Focus ad spend on working adults aged 30–50 earning $55K+ who live within a 5-mile radius of urban/suburban hubs
+## Dashboard:
+<img width="893" height="670" alt="Dashboard" src="https://github.com/user-attachments/assets/883ecaa9-4f14-4acb-9b33-71f165e79e80" />
